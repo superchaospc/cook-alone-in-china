@@ -30,7 +30,8 @@ def poster(frame, height, center):
         card_height = width * 3 // 2
         top = (height - card_height) // 2 + 72
     else:
-        top = round(height * .047)
+        # Allow 48 px of trial trimming and 48 px of breathing room at 720 wide.
+        top = round(height * .10)
     for label, offset, color in [("COOK", 0, cream), ("ALONE", title.getlength("COOK "), yellow)]:
         draw.text((x + offset, top), label, font=title, fill=color, anchor="lt")
     # Keep the smaller line widely tracked, like the approved cover.
