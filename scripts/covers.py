@@ -24,7 +24,13 @@ def poster(frame, height, center):
     cream, yellow = (255, 248, 232), (255, 211, 41)
     title = ImageFont.truetype(str(FONT), 212)
     x = (width - title.getlength("COOK ALONE"))/2
-    top = round(height*(.047 if height == 1440 else .073))
+    if height == 1920:
+        # The observed Shorts channel card center-crops the cover to 2:3.
+        # Leave another 48 px above the title at the final 720 px width.
+        card_height = width * 3 // 2
+        top = (height - card_height) // 2 + 72
+    else:
+        top = round(height * .047)
     for label, offset, color in [("COOK", 0, cream), ("ALONE", title.getlength("COOK "), yellow)]:
         draw.text((x + offset, top), label, font=title, fill=color, anchor="lt")
     # Keep the smaller line widely tracked, like the approved cover.
