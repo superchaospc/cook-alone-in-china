@@ -8,7 +8,7 @@
 
 | 项目 | 默认交付 |
 | --- | --- |
-| 成片 | 原速剪辑，1440×1080，4:3，30 fps；较长素材剪至 2:59 |
+| 成片 | 原速剪辑，1440×1080，4:3，30 fps；原片超过 3:00 时剪至 2:58 整，其余保留原时长，单集指定时长优先 |
 | 声音 | 英文第一人称、轻柔器乐和锅声。独立放置的旁白逐段生成，按实际录音排字幕 |
 | 包装 | 蓝色直角台标、大号英文字幕；从同一张烹饪动作实帧生成 720×960 和 720×1280 封面 |
 | 文件 | 一集五件：成片、原片、两张封面、含英文标题、正文及四个标签的 TXT |
@@ -23,7 +23,7 @@ Make a quiet English diary from footage of one person cooking at home in China. 
 
 | Part | What the skill produces |
 | --- | --- |
-| Picture | A real-time 4:3 edit at 1440×1080, 30 fps. Trim longer episodes to 2:59 by choosing shots |
+| Picture | A real-time 4:3 edit at 1440×1080, 30 fps. For sources over 3:00, select shots for an exact 2:58 cut. Keep shorter sources and those exactly 3:00 at their original length unless a different runtime is requested |
 | Sound | Conversational first-person English, kitchen ambience and a restrained instrumental score. Each independently placed performance gets its own recording |
 | Identity | Square-corner blue badge, readable English captions and two covers from one action frame, at 720×960 and 720×1280 |
 | Delivery | One episode folder with the finished video, source, two posters and an English publishing text file |
@@ -34,7 +34,7 @@ Make a quiet English diary from footage of one person cooking at home in China. 
 
 ```sh
 mkdir -p "$HOME/Projects" "$HOME/.codex/skills" "$HOME/.claude/skills"
-git clone --branch v1.0.3 https://github.com/superchaospc/cook-alone-in-china.git "$HOME/Projects/cook-alone-in-china"
+git clone --branch v1.0.4 https://github.com/superchaospc/cook-alone-in-china.git "$HOME/Projects/cook-alone-in-china"
 ln -s "$HOME/Projects/cook-alone-in-china" "$HOME/.codex/skills/cook-alone-in-china"
 ln -s "$HOME/Projects/cook-alone-in-china" "$HOME/.claude/skills/cook-alone-in-china"
 ```
