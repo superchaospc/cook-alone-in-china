@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make the matched mobile covers from one actual source frame."""
+"""Typeset matched mobile covers from a painted episode still."""
 import argparse
 import io
 import math
@@ -51,18 +51,24 @@ def poster(frame, height, center):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("source", type=Path)
-    p.add_argument("seconds", type=float, help="Timestamp on the original source")
+    p.add_argument("source", type=Path, help="Painted cover artwork, or a source video for the legacy frame layout")
+    p.add_argument("seconds", type=float, nargs="?", help="Legacy video mode only: source timestamp")
     p.add_argument("output", type=Path)
     p.add_argument("--center", type=float, default=.48, help="Horizontal crop bias, 0 to 1")
     args = p.parse_args()
-    if not math.isfinite(args.seconds) or args.seconds < 0 or not 0 <= args.center <= 1:
-        p.error("Invalid timestamp or crop bias")
-    data = subprocess.check_output(["ffmpeg", "-nostdin", "-v", "error", "-ss", str(args.seconds),
-        "-i", str(args.source), "-frames:v", "1", "-f", "image2pipe", "-c:v", "png", "-"])
-    if not data:
-        p.error("No frame at the requested timestamp")
-    frame = Image.open(io.BytesIO(data)).convert("RGB")
+    if not 0 <= args.center <= 1:
+        p.error("Center must be between 0 and 1")
+    if args.seconds is None:
+        with Image.open(args.source) as artwork:
+            frame = ImageOps.exif_transpose(artwork).convert("RGB")
+    else:
+        if not math.isfinite(args.seconds) or args.seconds < 0:
+            p.error("Invalid timestamp")
+        data = subprocess.check_output(["ffmpeg", "-nostdin", "-v", "error", "-ss", str(args.seconds),
+            "-i", str(args.source), "-frames:v", "1", "-f", "image2pipe", "-c:v", "png", "-"])
+        if not data:
+            p.error("No frame at the requested timestamp")
+        frame = Image.open(io.BytesIO(data)).convert("RGB")
     args.output.mkdir(parents=True, exist_ok=True)
     names = ("Cover-3x4.jpg", "Cover-9x16.jpg")
     with tempfile.TemporaryDirectory(dir=args.output) as tmp:
