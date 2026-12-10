@@ -9,7 +9,7 @@
 | 项目 | 默认交付 |
 | --- | --- |
 | 成片 | 原速剪辑，1440×1080，4:3，30 fps；原片超过 3:00 时剪至 2:58 整，其余按自然时长，可加开场预览，指定总时长含预览 |
-| Lin 版 | 选择 Lin 时两人一起做饭，Lin 用自己的音色以 `Today, Wayne didn't cook alone.` 开场，结尾平静地说 `I cook.`，停 0.5 秒，再说 `Wayne does the dishes.`。 |
+| Sherry 版 | 选择 Sherry 时两人一起做饭，Sherry 用自己的音色以 `Today, Wayne didn't cook alone.` 开场，结尾平静地说 `I cook.`，停 0.5 秒，再说 `Wayne does the dishes.`。 |
 | 片头画面 | 默认不另加菜名标题，保留蓝标和口播字幕。 |
 | Wayne 开场 | 片长允许时用 **“Today, Wayne still cooks alone.”**。节奏紧可从片尾复制一个或多个精彩镜头放到最前面，保留完整结尾 |
 | 声音 | 英文第一人称、轻柔器乐和锅声。独立放置的旁白逐段生成，按实际录音排字幕 |
@@ -27,7 +27,7 @@ Make a quiet English diary from footage of one person cooking at home in China. 
 | Part | What the skill produces |
 | --- | --- |
 | Picture | A real-time 4:3 edit at 1440×1080, 30 fps. For sources over 3:00, select shots for an exact 2:58 cut. For sources up to 3:00, keep the natural runtime plus any necessary preview. Include the preview within any fixed target |
-| Lin episodes | Lin and Wayne cook together. Lin opens with “Today, Wayne didn't cook alone.” In the same deadpan voice, she closes with two lines. She says “I cook.” After a 0.5-second pause, she says “Wayne does the dishes.” |
+| Sherry episodes | Sherry and Wayne cook together. Sherry opens with “Today, Wayne didn't cook alone.” In the same deadpan voice, she closes with two lines. She says “I cook.” After a 0.5-second pause, she says “Wayne does the dishes.” |
 | Opening picture | Keep the blue badge and spoken captions. Only add a dish title on request. |
 | Wayne opening | Use **“Today, Wayne still cooks alone.”** when time permits. For a tight start, copy one or more highlights from the ending to the front. Preserve the full ending |
 | Sound | Conversational first-person English, kitchen ambience and a restrained instrumental score. Each independently placed performance gets its own recording |
@@ -40,7 +40,7 @@ Make a quiet English diary from footage of one person cooking at home in China. 
 
 ```sh
 mkdir -p "$HOME/Projects" "$HOME/.agents/skills" "$HOME/.codex/skills" "$HOME/.claude/skills"
-git clone --branch v1.0.11 https://github.com/superchaospc/cook-alone-in-china.git "$HOME/Projects/cook-alone-in-china"
+git clone --branch v1.0.12 https://github.com/superchaospc/cook-alone-in-china.git "$HOME/Projects/cook-alone-in-china"
 ln -s "$HOME/Projects/cook-alone-in-china" "$HOME/.agents/skills/cook-alone-in-china"
 ln -s "$HOME/Projects/cook-alone-in-china" "$HOME/.codex/skills/cook-alone-in-china"
 ln -s "$HOME/Projects/cook-alone-in-china" "$HOME/.claude/skills/cook-alone-in-china"
