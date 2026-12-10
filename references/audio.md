@@ -1,10 +1,10 @@
 # Voice and kitchen sound
 
-Write against the locked cut. Put the independent performances in a private work directory. For example, a cue plan for a new episode might start with:
+Check the private series library for a matching standalone opening before synthesis. Measure the full recording at 1× and leave a breath before the first cooking cue. If needed, extend the preview with one or more highlights copied from the ending. Write the remaining lines against the locked cut. Put the independent performances in a private work directory. For example, a cue plan for a new episode might start with:
 
 ```json
 [
-  {"id": "open", "text": "[warmly] Just me in my kitchen here in China."},
+  {"id": "open", "text": "Today, Wayne still cooks alone."},
   {"id": "pan", "text": "Hear that? That's the spatula catching the edge."}
 ]
 ```

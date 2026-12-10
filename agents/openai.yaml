@@ -1,4 +1,4 @@
 interface:
   display_name: "Cook Alone in China"
   short_description: "Turn solo home cooking into a quiet English video diary"
-  default_prompt: "Use $cook-alone-in-china to make a quiet English cooking diary from my footage."
+  default_prompt: "Use $cook-alone-in-china to make a quiet English cooking diary from my footage. Open with ‘Today, Wayne still cooks alone.’ when time permits. For a tight start, copy one or more highlights to the front and preserve the ending."

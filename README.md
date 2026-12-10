@@ -8,7 +8,8 @@
 
 | 项目 | 默认交付 |
 | --- | --- |
-| 成片 | 原速剪辑，1440×1080，4:3，30 fps；原片超过 3:00 时剪至 2:58 整，其余保留原时长，单集指定时长优先 |
+| 成片 | 原速剪辑，1440×1080，4:3，30 fps；原片超过 3:00 时剪至 2:58 整，其余按自然时长，可加开场预览，指定总时长含预览 |
+| 开场 | 片长允许时用 **“Today, Wayne still cooks alone.”**。节奏紧可从片尾复制一个或多个精彩镜头放到最前面，保留完整结尾 |
 | 声音 | 英文第一人称、轻柔器乐和锅声。独立放置的旁白逐段生成，按实际录音排字幕 |
 | 包装 | 蓝色直角台标、大号英文字幕；选本集真实动作截图，参考截图加工绘制，再用同一母图排出 720×960 和 720×1280 封面 |
 | 文件 | 交付目录与成片文件统一命名 `<菜名><YYYYMMDD>` / `<菜名><YYYYMMDD>.mp4`（如 `蛋炒饭20261209/蛋炒饭20261209.mp4`）；一集五件：成片、原片、两张封面、含英文标题、正文及四个标签的 TXT |
@@ -23,7 +24,8 @@ Make a quiet English diary from footage of one person cooking at home in China. 
 
 | Part | What the skill produces |
 | --- | --- |
-| Picture | A real-time 4:3 edit at 1440×1080, 30 fps. For sources over 3:00, select shots for an exact 2:58 cut. Keep shorter sources and those exactly 3:00 at their original length unless a different runtime is requested |
+| Picture | A real-time 4:3 edit at 1440×1080, 30 fps. For sources over 3:00, select shots for an exact 2:58 cut. For sources up to 3:00, keep the natural runtime plus any necessary preview. Include the preview within any fixed target |
+| Opening | Use **“Today, Wayne still cooks alone.”** when time permits. For a tight start, copy one or more highlights from the ending to the front. Preserve the full ending |
 | Sound | Conversational first-person English, kitchen ambience and a restrained instrumental score. Each independently placed performance gets its own recording |
 | Identity | Square-corner blue badge, readable English captions and two covers typeset from one illustration painted from an actual frame of the episode, at 720×960 and 720×1280 |
 | Delivery | One episode folder named `<DishName><YYYYMMDD>` containing `<DishName><YYYYMMDD>.mp4` (e.g. `蛋炒饭20261209/蛋炒饭20261209.mp4`), source, two posters and an English publishing text file |
@@ -34,7 +36,7 @@ Make a quiet English diary from footage of one person cooking at home in China. 
 
 ```sh
 mkdir -p "$HOME/Projects" "$HOME/.agents/skills" "$HOME/.codex/skills" "$HOME/.claude/skills"
-git clone --branch v1.0.8 https://github.com/superchaospc/cook-alone-in-china.git "$HOME/Projects/cook-alone-in-china"
+git clone --branch v1.0.9 https://github.com/superchaospc/cook-alone-in-china.git "$HOME/Projects/cook-alone-in-china"
 ln -s "$HOME/Projects/cook-alone-in-china" "$HOME/.agents/skills/cook-alone-in-china"
 ln -s "$HOME/Projects/cook-alone-in-china" "$HOME/.codex/skills/cook-alone-in-china"
 ln -s "$HOME/Projects/cook-alone-in-china" "$HOME/.claude/skills/cook-alone-in-china"
