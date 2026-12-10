@@ -1,6 +1,6 @@
 # Voice and kitchen sound
 
-Check the private series library for a matching standalone opening before synthesis. Measure the full recording at 1× and leave a breath before the first cooking cue. If needed, extend the preview with one or more highlights copied from the ending. Write the remaining lines against the locked cut. Put the independent performances in a private work directory. For example, a cue plan for a new episode might start with:
+With Wayne, open with ‘Today, Wayne still cooks alone.’ when time permits. When Lin is selected, they cook together. Lin says “Today, Wayne didn't cook alone.” first and ends directly with “Wayne does the dishes.” in her own voice. Cache each Lin line separately by text and voice. Reserve a beat before the last line. The example below uses Wayne. Check the private series library for a matching standalone opening before synthesis. Measure the full recording at 1× and leave a breath before the first cooking cue. If needed, extend the preview with one or more highlights copied from the ending. Write the remaining lines against the locked cut. Put the independent performances in a private work directory. For example, a cue plan for a new episode might start with:
 
 ```json
 [
