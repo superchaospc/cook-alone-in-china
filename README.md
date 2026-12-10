@@ -34,7 +34,7 @@ Make a quiet English diary from footage of one person cooking at home in China. 
 
 ```sh
 mkdir -p "$HOME/Projects" "$HOME/.agents/skills" "$HOME/.codex/skills" "$HOME/.claude/skills"
-git clone --branch v1.0.6 https://github.com/superchaospc/cook-alone-in-china.git "$HOME/Projects/cook-alone-in-china"
+git clone --branch v1.0.8 https://github.com/superchaospc/cook-alone-in-china.git "$HOME/Projects/cook-alone-in-china"
 ln -s "$HOME/Projects/cook-alone-in-china" "$HOME/.agents/skills/cook-alone-in-china"
 ln -s "$HOME/Projects/cook-alone-in-china" "$HOME/.codex/skills/cook-alone-in-china"
 ln -s "$HOME/Projects/cook-alone-in-china" "$HOME/.claude/skills/cook-alone-in-china"
